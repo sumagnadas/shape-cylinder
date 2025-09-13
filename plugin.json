@@ -1,0 +1,5 @@
+{
+    "main": "cylinder_plugin.py",
+    "shape_class": "Cylinder",
+    "name": "Cylinder"
+}
